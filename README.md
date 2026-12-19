@@ -1,5 +1,11 @@
 # filtro-corpus
 
+![filtro-corpus — attack → blocked, methods private](docs/demo.gif)
+
+**Methods kept private. Results shown. Attacked by my own red team.**  
+📊 **[Robustness & Cybersecurity Evidence →](EVIDENCE.md)** — Filters a training/RAG corpus for poisoning; quarantines the clear, flags the rest, **never deletes**. 27/27 tests, 7 red-team cases. Built to EU AI Act Art. 15 / Annex IV and mapped to OWASP, NIST, MITRE ATLAS, ISO/IEC. Every number measured.
+
+
 Filters a folder of documents — a training set or a RAG corpus — for poisoning before you trust
 it. It finds near-duplicate clusters (MinHash + LSH, exact Jaccard to confirm), rare trigger
 tokens and phrases shared across many documents (coordinated/volume poisoning), and per-document
